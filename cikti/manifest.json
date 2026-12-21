@@ -1,0 +1,18 @@
+{
+  "manifest_surum": 1,
+  "surum": "2026.52.12211030",
+  "tarih": "2026-12-21T10:30:04Z",
+  "dosya": "freewill-tr-2026.52.12211030.txt",
+  "dosya_gz": "freewill-tr-2026.52.12211030.txt.gz",
+  "sayi": 776019,
+  "bayt": 15893213,
+  "sha256": "4439ec907899da447b6d23e4f30ff9af957d263c4d91e80cc4b4c569517e0dc0",
+  "sha256_gz": "d2661b626b179149c09f68a918ef062dcff2d9ae0f4b37b60749bd458481008e",
+  "kaynak_sayilari": {
+    "hagezi": 733878,
+    "blp": 342623,
+    "turkadf": 84,
+    "freewill_kesif": 369,
+    "izin_ile_cikan": 67
+  }
+}
